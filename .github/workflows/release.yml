@@ -171,6 +171,7 @@ jobs:
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: unsigned
+          overwrite: true
           path: ${{ runner.temp }}/unsigned
           retention-days: 1
           if-no-files-found: error
@@ -178,6 +179,7 @@ jobs:
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: manifest
+          overwrite: true
           path: ${{ runner.temp }}/manifest.json
           retention-days: 1
           if-no-files-found: error
@@ -235,6 +237,7 @@ jobs:
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: signature
+          overwrite: true
           path: ${{ runner.temp }}/sign/manifest.json.sig
           retention-days: 1
           if-no-files-found: error
@@ -302,6 +305,7 @@ jobs:
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: release
+          overwrite: true
           path: ${{ runner.temp }}/publish
           retention-days: 1
           if-no-files-found: error
